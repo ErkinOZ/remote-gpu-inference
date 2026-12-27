@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.log
+*.pem
+*.key
+.ssh/
+id_ed25519*
+vast_ed25519*
+
+# Editor temporary files
+*.swp
+*.swo
